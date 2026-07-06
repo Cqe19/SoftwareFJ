@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Variables de entorno
+.env
+
+# Configuración de VS Code (opcional)
+.vscode/
+
+# Archivos de registro
+*.log

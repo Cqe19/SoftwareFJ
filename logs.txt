@@ -1,0 +1,272 @@
+[2026-07-06 17:50:35] [INFO] Cliente registrado: Isaac Quintero
+[2026-07-06 17:50:35] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:52:12] [INFO] Cliente registrado: Juan Fernandez
+[2026-07-06 17:52:12] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:53:36] [INFO] Servicio creado: Sala de Reuniones
+[2026-07-06 17:53:36] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:54:27] [INFO] Cliente registrado: Pepito
+[2026-07-06 17:54:27] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:55:29] [INFO] Servicio creado: Portatil empresarial
+[2026-07-06 17:55:29] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:56:58] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:56:58] [INFO] Cliente registrado: Ana García
+[2026-07-06 17:56:58] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:56:58] [ERROR] Error al registrar cliente: El nombre es obligatorio.
+[2026-07-06 17:56:58] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:56:58] [INFO] Cliente registrado: Luis Pérez
+[2026-07-06 17:56:58] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:56:58] [INFO] Servicio creado: Sala de reuniones
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:56:58] [INFO] Servicio creado: Portátil
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:56:58] [INFO] Servicio creado: Consultoría
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:56:58] [ERROR] Error al crear servicio: Tipo de servicio no válido.
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:56:58] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:56:58] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:56:58] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:56:58] [INFO] Reserva cancelada: Ana García - Sala de reuniones - Cancelada
+[2026-07-06 17:56:58] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:56:58] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:01] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:01] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:01] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:01] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:01] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:01] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:01] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:01] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:01] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:01] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:01] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:01] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:01] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:01] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:03] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:03] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:03] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:03] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:03] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:03] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:03] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:03] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:03] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:03] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:03] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:03] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:03] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:03] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:05] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:05] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:05] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:05] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:05] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:05] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:05] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:05] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:05] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:05] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:05] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:05] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:05] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:05] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:06] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:06] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:06] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:06] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:06] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:06] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:06] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:06] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:06] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:06] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:06] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:06] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:06] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:06] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:09] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:09] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:09] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:09] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:09] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:09] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:09] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:09] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:09] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:09] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:09] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:09] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:09] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:09] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:13] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:13] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:13] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:13] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:13] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:13] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:13] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:13] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:13] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:13] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:13] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:13] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:13] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:13] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:16] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:16] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:16] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:16] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:16] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:16] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:16] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:16] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:16] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:16] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:16] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:16] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:16] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:16] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:18] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:18] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:18] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:18] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:18] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:18] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:18] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:18] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:18] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:18] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:18] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:18] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:18] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:18] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:19] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:19] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:19] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:19] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:19] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:19] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:19] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:19] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:19] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:19] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:19] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:19] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:19] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:19] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:19] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:19] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:19] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:20] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:20] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:20] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:20] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:20] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:20] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:20] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:20] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:20] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:20] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:20] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:20] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:21] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:21] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:21] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:21] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:21] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:21] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:21] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:21] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:21] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:21] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:21] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:21] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:57:25] [INFO] Inicio de simulación de operaciones
+[2026-07-06 17:57:25] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:25] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:25] [ERROR] Error al registrar cliente: El documento ya existe.
+[2026-07-06 17:57:25] [INFO] Finaliza intento de registro de cliente
+[2026-07-06 17:57:25] [ERROR] Error al crear servicio: El código del servicio ya existe.
+[2026-07-06 17:57:25] [INFO] Finaliza intento de creación de servicio
+[2026-07-06 17:57:25] [INFO] Reserva creada: Ana García - Sala de reuniones
+[2026-07-06 17:57:25] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:25] [ERROR] Error al crear reserva: El cliente no existe.
+[2026-07-06 17:57:25] [INFO] Finaliza intento de creación de reserva
+[2026-07-06 17:57:25] [ERROR] Error al cancelar reserva: La reserva ya estaba cancelada.
+[2026-07-06 17:57:25] [INFO] Finaliza intento de cancelación de reserva
+[2026-07-06 17:57:25] [INFO] Fin de simulación de operaciones
+[2026-07-06 17:58:05] [INFO] Reserva creada: Pepito - Portatil empresarial
+[2026-07-06 17:58:05] [INFO] Finaliza intento de creación de reserva
